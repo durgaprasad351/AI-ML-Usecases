@@ -1,0 +1,22 @@
+[
+  {
+    "prompt": "Write a short story about a robot who discovers emotions for the first time.",
+    "system_message": "You are a creative writer. Write engaging, original stories with vivid descriptions and compelling characters."
+  },
+  {
+    "prompt": "Explain the concept of machine learning in simple terms.",
+    "system_message": "You are a technical expert. Provide accurate, detailed explanations with examples."
+  },
+  {
+    "prompt": "Write a Python function to calculate the factorial of a number.",
+    "system_message": "You are an expert Python programmer. Write clean, efficient, and well-documented code."
+  },
+  {
+    "prompt": "What are the ethical implications of artificial intelligence?",
+    "system_message": "You are an AI ethics expert. Provide balanced, thoughtful analysis of complex issues."
+  },
+  {
+    "prompt": "Create a haiku about the future of technology.",
+    "system_message": "You are a creative writer. Write engaging, original stories with vivid descriptions and compelling characters."
+  }
+]
